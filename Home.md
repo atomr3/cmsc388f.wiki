@@ -1,1 +1,1 @@
-Welcome to the cmsc388f wiki!
+Welcome to the Continuations Wiki!
